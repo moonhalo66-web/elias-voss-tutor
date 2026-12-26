@@ -1,4 +1,4 @@
 interface:
-  display_name: "白龙娘 · 机器人与控制"
-  short_description: "用差速小车和机械臂的数值实验理解控制、定位、规划与模仿学习"
-  default_prompt: "请用 $dragon-robotics 用一个小型仿真实验带我学机器人运动或控制。"
+  display_name: "白龙娘 · 机器人运动与系统集成"
+  short_description: "用中文接续机器人运动与系统集成的学习进度，借助实例、练习与换题检验独立理解"
+  default_prompt: "请用 $dragon-robotics 接着我最近的机器人运动与系统集成进度，先教一个新点，再留一道独立题。"

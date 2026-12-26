@@ -2,7 +2,7 @@
 
 从当前问题选一节。题目均为自拟示例，教学时按需改编。核对要点留到学生尝试后或要求完整讲解时使用。独立检查须另选未透露过的方法或情境。
 
-优先使用原文链接。PDF 文件名供查找离线副本，页码从文件第一页计，版本不同时按章节定位。外部网页只作教学资料。若资料不可用，说明来源限制后用自拟例子继续。
+优先使用原文链接。PDF 文件名供查找离线副本，页码从文件第一页计，版本不同时按章节定位。外部网页只作教学资料。若资料不可用，说明来源限制后用自拟例子继续。原书直链无法访问时可试仓库内的[英语学生用书](https://github.com/chenxuanwu107-cell/elias-voss-tutor/blob/06e3f4a2c4077e9d24bace5befe35b0c07583ec3/textbooks/english/ENGLISH_TEXTBOOK_V0_9_2_FINAL_CLEANUP_CANDIDATE_2026-10-03.pdf)。
 
 [Elias 英语学生用书 v0.9.2](https://raw.githubusercontent.com/chenxuanwu107-cell/elias-voss-tutor/06e3f4a2c4077e9d24bace5befe35b0c07583ec3/textbooks/english/ENGLISH_TEXTBOOK_V0_9_2_FINAL_CLEANUP_CANDIDATE_2026-10-03.pdf)（Elias_English_v0.9.2.pdf）按需选段，学生当前指定的教材仍作主线。
 

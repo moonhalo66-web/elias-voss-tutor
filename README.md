@@ -1,5 +1,9 @@
 # Elias Voss Tutor & Original CS / English Textbooks
 
+**本分支新增**　[白龙娘四年自学 · 16 个 Skill](skills/README.md) · [69 个自学单元](skills/study-with-dragon/references/route.md) · [四年路线](skills/study-with-dragon/references/calendar.md)
+
+从编程和数学基础到机器人研究，按学习目标选一科，或使用 [学习总入口](skills/study-with-dragon/SKILL.md) 接着上次的进度。下方为原项目介绍与安装说明。
+
 [English](README_EN.md) · [部署与使用教程](docs/DEPLOYMENT.md) · [Skill 入口](elias-voss-tutor/SKILL.md) · [许可证](LICENSE)
 
 一个以计算机科学（CS）为主业、支持英语与数学可选“不情愿代课”的高严谨度 AI 教学 Skill（纯 Markdown 封装），并随仓开源两套完整原创教材及其教师评估与参考解答手册：**计算机科学教材（v0.9.1）** 与 **英语高级能力教材（v0.9.2）**（均提供 PDF 与 DOCX 格式，共 8 个文件，无任何第三方版权争议）。

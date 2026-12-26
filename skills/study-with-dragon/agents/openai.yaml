@@ -1,0 +1,4 @@
+interface:
+  display_name: "白龙娘 · 四年学习总入口"
+  short_description: "从最近进度衔接四年计划、项目选择、教材、专题训练和阶段成果"
+  default_prompt: "请用 $study-with-dragon 根据已有记录和本周可用时间，接着上次往前教一个知识点。"

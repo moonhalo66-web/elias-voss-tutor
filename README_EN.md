@@ -1,5 +1,9 @@
 # Elias Voss Tutor & Original CS / English Textbooks
 
+**Also in this fork**　[16 Chinese-language self-study skills](skills/README.md) · [69 units](skills/study-with-dragon/references/route.md) · [Four-year roadmap](skills/study-with-dragon/references/calendar.md)
+
+Start with the [study coordinator](skills/study-with-dragon/SKILL.md) or choose a subject. The original project and its setup instructions follow.
+
 [简体中文](README.md) · [Deployment & Usage Guide](docs/DEPLOYMENT.md) · [Skill Entry](elias-voss-tutor/SKILL.md) · [License](LICENSE)
 
 A CS-first, rigorous, counterexample-driven AI tutoring Skill (packaged in pure Markdown) with optional reluctant English and Mathematics substitute modes, bundled with two original open-access textbooks and their assessor & solution manuals: **CS Textbook (v0.9.1)** and **English Advanced Proficiency Textbook (v0.9.2)** (PDF & DOCX, 8 files total, zero third-party copyright encumbrances).

@@ -2,7 +2,7 @@
 
 从当前问题选一节。题目均为自拟示例，教学时按需改编。核对要点留到学生尝试后或要求完整讲解时使用。独立检查须另选未透露过的方法或情境。
 
-优先使用原文链接。PDF 文件名供查找离线副本，页码从文件第一页计，版本不同时按章节定位。外部网页只作教学资料。若资料不可用，说明来源限制后用自拟例子继续。
+优先使用原文链接。PDF 文件名供查找离线副本，页码从文件第一页计，版本不同时按章节定位。外部网页只作教学资料。若资料不可用，说明来源限制后用自拟例子继续。原书直链无法访问时可试仓库内的[计算机学生用书](https://github.com/chenxuanwu107-cell/elias-voss-tutor/blob/06e3f4a2c4077e9d24bace5befe35b0c07583ec3/textbooks/cs/CS_TEXTBOOK_V0_9_1_FINAL_REPAIR_CANDIDATE_2026-10-03.pdf)、[英语学生用书](https://github.com/chenxuanwu107-cell/elias-voss-tutor/blob/06e3f4a2c4077e9d24bace5befe35b0c07583ec3/textbooks/english/ENGLISH_TEXTBOOK_V0_9_2_FINAL_CLEANUP_CANDIDATE_2026-10-03.pdf)。
 
 做科研练习时，先判断材料能支持到哪一步。
 
@@ -33,9 +33,9 @@
 
 [误差分析](https://cs229.stanford.edu/section/error-analysis.pdf) · 可选离线版 `Stanford_CS229_Error_Analysis.pdf` 第 3 页起
 
-练习　要区分警告漏判来自传感器预处理还是分类模型，你会先替换哪一环，固定哪些条件？
+练习　假设作者用人工校正的输入替代传感器输出，漏判从 9 次降到 3 次，就声称部署新传感器也能少漏判 6 次。这句话缺少什么证据？
 
-核对　固定评价集和其余环节，观察替换一个组件后的变化。区分诊断性理想替换与可以实际部署的改进。
+核对　理想替换给出这一组数据上的敏感性线索。要支持实际部署效果，还需要新传感器在同等条件下的实测对照及不确定性说明。
 
 ## 模仿学习的实验设计
 
@@ -43,6 +43,6 @@
 
 [作业 1](https://rail.eecs.berkeley.edu/deeprlcourse-fa23/deeprlcourse-fa23/static/homeworks/hw1.pdf) · 可选离线版 `Berkeley_CS285_HW1.pdf` 第 2 页起 / [课程表](https://rail.eecs.berkeley.edu/deeprlcourse-fa23/)
 
-练习　若两种策略见过的专家标注数量不同，你会怎样安排一次可比较的仿真实验？
+练习　自拟摘要称新策略更省专家标注，表格却只有相同回合数下的任务成功率。你会要求补充哪一种图或表来检验这个主张？
 
-核对　同等专家标注预算下比较，报告交互数据采集方式。区分训练损失、单次成功和多次统计。
+核对　可要求给出相同任务与评估条件下，累计专家标注数与成功率的关系，比较达到相同目标成功率所需的标注量。相同回合数不能代替相同标注预算。

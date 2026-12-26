@@ -1,0 +1,4 @@
+interface:
+  display_name: "白龙娘 · 物理实验与工程力学"
+  short_description: "用中文接续物理实验与工程力学的学习进度，借助实例、练习与换题检验独立理解"
+  default_prompt: "请用 $dragon-physics 接着我最近的物理实验与工程力学进度，先教一个新点，再留一道独立题。"

@@ -1,4 +1,4 @@
 interface:
-  display_name: "白龙娘 · C++ 与数据结构"
-  short_description: "用机器人日志和边界测试练习标准 C++、对象生命周期与数据结构"
-  default_prompt: "请用 $dragon-cpp 带我接着学 C++，从最近的实现挑一个值得练的边界。"
+  display_name: "白龙娘 · C、C++ 与算法"
+  short_description: "用中文接续C、C++ 与算法的学习进度，借助实例、练习与换题检验独立理解"
+  default_prompt: "请用 $dragon-cpp 接着我最近的C、C++ 与算法进度，先教一个新点，再留一道独立题。"
