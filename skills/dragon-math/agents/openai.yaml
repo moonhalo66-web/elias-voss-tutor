@@ -1,0 +1,4 @@
+interface:
+  display_name: "白龙娘 · 数学与概率"
+  short_description: "用样本空间、几何直觉和反例教概率论、线性代数与微积分"
+  default_prompt: "请用 $dragon-math 接着我最近的数学进度，先用一个直观例子讲清下一步。"

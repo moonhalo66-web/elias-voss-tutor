@@ -1,0 +1,4 @@
+interface:
+  display_name: "白龙娘 · 英语听说与表达"
+  short_description: "衔接新概念英语进度，练习语境辨义、独立复述和科研英语表达"
+  default_prompt: "请用 $dragon-english 接着我的英语进度学，用一个新的生活场景练独立表达。"

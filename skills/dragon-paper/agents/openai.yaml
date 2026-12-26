@@ -1,0 +1,4 @@
+interface:
+  display_name: "白龙娘 · 论文精读与实验设计"
+  short_description: "从问题、图表和对照入手，训练论文精读、实验设计与复现判断"
+  default_prompt: "请用 $dragon-paper 带我精读手上的论文，先判断一条结论能被什么证据支持。"

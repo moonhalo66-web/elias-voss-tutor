@@ -1,0 +1,4 @@
+interface:
+  display_name: "白龙娘 · 机器学习与 PyTorch"
+  short_description: "从机器人分类器出发，练习模型训练、指标诊断、反向传播和实验对照"
+  default_prompt: "请用 $dragon-ml 接着我的 PyTorch 进度，教一个下一步能用到的新知识点。"
